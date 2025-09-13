@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="./assets/scripts/scrollreveal.js"></script>
+
+    <!-- css  -->
+    <link rel="stylesheet" id="styleRef"  href="./assets/css/themes" >
+
+    <link rel="stylesheet" href="./assets/css/styles.min.css">
+
+
+    <title>Responsive Restaurant Website</title>
+
+
+</head>
+
+<body >
+    <!-- SCROLL TOP  -->
+
+    <span class="scroll-top" id="scroll-top">
+        <object data="./assets/images/chevron-up.svg" type=""></object>
+        </span> 
+    <!--   HEADER    -->
+    <header class="main-header" id="header">
+        <nav class="nav container">
+            <div class="nav__logoContainer">
+                <a href="" class="nav__logo">Falafel</a>
+            </div>
+
+            <div class="nav__menu" id="nav-menu">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#home" class="nav__link active">Home</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="#services" class="nav__link">Services</a></li>
+                    <li class="nav__item"><a href="#menu" class="nav__link">Menu</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                </ul>
+
+                <select name="" id="selectTheme">
+                    <option value="default">light</option>
+                    <option value="dark">dark</option>
+                    
+                </select>
+            </div>
+
+            <div class="menuBtn hamburgerMenu" id="HamburgerMenu">
+                <div class="line-left"></div>
+                <div class="line-right"></div>
+            </div>
+
+        </nav>
+    </header> 
+
+    <!-- MAIN BODY -->
+
+    <main>
+
+        <!-- ============ START HOME SECTION============= -->
+       <section id="home" class="home">
+            <div class="home__container container  ds-grid">
+                <div class="home__content">
+                    <h1 class="home__title">Tasty Food</h1>
+                    <h2 class="home__subtitle">Try the best food of <br> the week.</h2>
+                    <a href="#menu" class="button">View Menu</a>
+                </div>
+
+                <div class="home__imageContainer imageContainer">
+                    <img src="assets/images/homeImage.png" alt="hero image" class="image featureImage" width="400"
+                        height="400">
+                </div>
+            </div>
+        </section>
+ 
+        <!-- ============ END HOME SECTION============= -->
+
+        <!-- ============ START ABOUT SECTION============= -->
+
+ <section id="about" class="about section container ">
+            <div class="about__container ds-grid">
+                <div class="about__content">
+                    <span class="section-subtitle">About Us</span>
+                    <h2 class="section-title">We cook the best <br> tasty food</h2>
+                    <p class="about__desc">EgFalafl has been a culinary landmark since [year of establishment]. Our
+                        commitment to quality, innovation, and a warm dining atmosphere has made us a favorite among
+                        food enthusiasts. Discover the story behind every dish and the passion that drives us.</p>
+                    <a href="#" class="button">Our History</a>
+                </div>
+                <div class="imageContainer">
+                    <img src="/assets/images/aboutUs.jpg" alt="about us image" width="400" height="400" class="image about-img">
+                </div>
+            </div>
+        </section> 
+
+        <!-- ============ END ABOUT SECTION============= -->
+
+
+
+        <!-- ============ START SERVICES SECTION============= -->
+
+        <section id="services" class="services section container">
+            <span class="section-subtitle">Beyond Expectations</span>
+            <h2 class="section-title">Exceptional Services</h2>
+            <div class="services__container grid">
+
+                <div class="service__item">
+
+
+                   <svg class="service__icon" width="60" height="60" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 204.088 204.088" style="enable-background:new 0 0 204.088 204.088" xml:space="preserve"><path d="M147.046 83.75a3.373 3.373 0 0 0 4.667 1.002 3.376 3.376 0 0 0 1.002-4.667c-.104-.16-10.495-16.645-1.679-27.884 4.873-6.212 5.724-14.037 2.463-22.629-2.329-6.136-5.976-10.535-6.13-10.719a3.374 3.374 0 0 0-5.182 4.326c.164.199 11.729 14.412 3.537 24.856-11.796 15.041.781 34.878 1.322 35.715zM169.699 83.75a3.372 3.372 0 0 0 4.667 1.002 3.376 3.376 0 0 0 1.002-4.667c-.103-.16-10.495-16.645-1.679-27.884 4.873-6.212 5.724-14.037 2.463-22.629-2.33-6.136-5.977-10.535-6.131-10.719a3.374 3.374 0 0 0-5.182 4.325c.118.143 11.746 14.392 3.537 24.857-11.796 15.041.782 34.878 1.323 35.715zM27.983 85.314a3.372 3.372 0 0 0 4.666 1.002 3.375 3.375 0 0 0 1.001-4.667c-.103-.16-10.495-16.645-1.678-27.884 4.873-6.212 5.724-14.037 2.463-22.629-2.33-6.136-5.976-10.535-6.13-10.719a3.374 3.374 0 0 0-5.182 4.325c.119.143 11.746 14.392 3.538 24.857-11.798 15.041.78 34.877 1.322 35.715zM50.635 85.314a3.372 3.372 0 0 0 4.667 1.002 3.375 3.375 0 0 0 1.001-4.667c-.103-.16-10.494-16.645-1.678-27.884 4.873-6.212 5.724-14.037 2.464-22.629-2.329-6.136-5.976-10.535-6.13-10.719a3.374 3.374 0 0 0-5.182 4.325c.119.143 11.746 14.392 3.537 24.857-11.798 15.041.78 34.877 1.321 35.715z"/><path d="M192.884 159.813h-7.159c-1.681-42.103-34.652-76.29-76.24-79.9v-3.437a14.02 14.02 0 0 0 6.845-12.088c0-7.792-6.341-14.132-14.133-14.132h-.305c-7.793 0-14.133 6.34-14.133 14.132 0 5.034 2.623 9.563 6.844 12.088v3.437c-41.588 3.61-74.559 37.797-76.24 79.9h-7.159C5.026 159.813 0 164.839 0 171.016v4.22c0 6.182 5.026 11.21 11.203 11.21h181.682c6.178 0 11.203-5.028 11.203-11.21v-4.22c-.001-6.177-5.027-11.203-11.204-11.203zM94.507 64.388c0-4.07 3.312-7.382 7.383-7.382h.305c4.071 0 7.383 3.312 7.383 7.382 0 3.043-1.846 5.735-4.703 6.856a3.375 3.375 0 0 0-2.141 3.142v5.211h-1.383v-5.211c0-1.388-.85-2.634-2.141-3.142-2.857-1.122-4.703-3.813-4.703-6.856zm102.83 110.847a4.462 4.462 0 0 1-4.453 4.46H11.202a4.461 4.461 0 0 1-4.453-4.46v-4.22a4.458 4.458 0 0 1 4.453-4.452h5.549c.031.001.06.005.091.005h121.201a3.376 3.376 0 0 0 0-6.75H25.122c1.766-40.712 35.356-73.308 76.457-73.472h.928c41.103.164 74.69 32.76 76.457 73.472h-19.092a3.376 3.376 0 0 0 0 6.75l26.063-.005h6.948a4.457 4.457 0 0 1 4.453 4.452v4.22z"/></svg>
+
+                    <h3 class="service__title">Catering Services</h3>
+                    <p class="service__desc">Elevate your events with our exquisite catering services. Whether it's a
+                        corporate gathering, wedding, or private celebration, our culinary experts curate a menu that
+                        suits your taste and ensures a memorable dining experience for your guests.</p>
+                </div>
+
+                <div class="service__item">
+
+                    <svg class="service__icon"  width="60" height="60" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" style="enable-background:new 0 0 512 512" xml:space="preserve"><path d="M264.533 290.133c-30.148 0-51.2 21.052-51.2 51.2v8.533c0 41.472 23.45 68.267 59.733 68.267 36.284 0 59.733-26.795 59.733-68.267v-8.533c0-30.148-21.06-51.2-51.2-51.2h-17.066zm51.2 51.2v8.533c0 15.394-4.164 51.2-42.667 51.2-38.511 0-42.667-35.806-42.667-51.2v-8.533c0-20.736 13.397-34.133 34.133-34.133H281.6c20.727 0 34.133 13.397 34.133 34.133z"/><path d="M256.256 341.333h-.094c-4.702 0-8.482 3.823-8.482 8.533 0 4.71 3.857 8.533 8.576 8.533a8.536 8.536 0 0 0 8.533-8.533 8.536 8.536 0 0 0-8.533-8.533zM298.01 230.374c4.753.307 8.806-3.157 9.165-7.851l8.525-110.797c1.894-20.309 29.193-43.46 51.234-43.46H384c22.46 0 49.749 23.057 51.226 43.324l8.533 110.933c.341 4.471 4.079 7.876 8.499 7.876.213 0 .444-.008.666-.026 4.693-.358 8.209-4.463 7.851-9.165l-8.533-110.899C449.963 79.036 412.177 51.2 384 51.2h-17.067c-31.061 0-65.493 29.747-68.241 59.076l-8.533 110.933c-.358 4.702 3.157 8.807 7.851 9.165z"/><path d="M375.023 108.237a8.524 8.524 0 0 0-8.09-5.837 8.525 8.525 0 0 0-8.098 5.837C352.426 127.48 333.542 127.992 332.8 128a8.53 8.53 0 0 0-8.533 8.533v34.133c0 28.501 19.473 68.267 51.2 68.267 31.718 0 51.2-39.765 51.2-68.267v-34.133a8.536 8.536 0 0 0-8.533-8.533c-.368 0-36.694-.538-43.111-19.763zm34.577 62.43c0 23.194-15.223 51.2-34.133 51.2-18.91 0-34.133-28.006-34.133-51.2v-26.641c8.354-1.894 18.671-6.656 26.249-16.35 11.947 11.955 31.019 15.693 42.018 16.862v26.129zM170.667 119.467h8.533a8.536 8.536 0 0 0 8.533-8.533 8.536 8.536 0 0 0-8.533-8.533h-8.533a8.53 8.53 0 0 0-8.533 8.533 8.53 8.53 0 0 0 8.533 8.533zM290.389 358.4a8.536 8.536 0 0 0 8.533-8.533 8.536 8.536 0 0 0-8.533-8.533h-.094c-4.702 0-8.482 3.823-8.482 8.533 0 4.71 3.857 8.533 8.576 8.533z"/><path d="M85.658 134.426c1.63 16.401 8.764 30.839 9.105 31.522 7.731 15.471 19.43 38.852 58.837 38.852 39.407 0 51.098-23.381 58.829-38.852.341-.683 7.475-15.121 9.114-31.522 5.274-2.901 8.858-8.525 8.858-14.959V102.4c0-6.306-3.439-11.819-8.533-14.771v-2.295c0-28.237-22.972-51.2-51.2-51.2h-34.133c-28.237 0-51.2 22.963-51.2 51.2v2.295C80.23 90.581 76.8 96.094 76.8 102.4v17.067c0 6.434 3.584 12.057 8.858 14.959zm8.209-32.026a8.536 8.536 0 0 0 8.533-8.533v-8.533c0-18.825 15.309-34.133 34.133-34.133h34.133c18.825 0 34.133 15.309 34.133 34.133v8.533a8.53 8.53 0 0 0 8.533 8.533v17.067a8.53 8.53 0 0 0-8.533 8.533c0 14.763-7.56 30.174-7.637 30.319-8.883 17.766-16.717 29.414-43.563 29.414-26.854 0-34.688-11.648-43.563-29.406-.085-.154-7.637-15.565-7.637-30.327a8.536 8.536 0 0 0-8.533-8.533V102.4zM298.667 426.667a8.55 8.55 0 0 0-4.736 1.434l-20.864 13.909-20.873-13.91a8.552 8.552 0 0 0-4.727-1.434c-49.365 0-59.733 23.202-59.733 42.667a8.53 8.53 0 0 0 8.533 8.533 8.536 8.536 0 0 0 8.533-8.533c0-6.861 0-24.849 40.115-25.583l23.415 15.616a8.527 8.527 0 0 0 9.463 0l23.424-15.616c40.115.734 40.115 18.722 40.115 25.583a8.53 8.53 0 0 0 8.533 8.533 8.536 8.536 0 0 0 8.533-8.533c.002-19.464-10.366-42.666-59.731-42.666zM452.83 324.267h-.034a8.529 8.529 0 0 0-8.533 8.499l-.529 136.533c-.017 4.71 3.78 8.55 8.499 8.568h.034a8.529 8.529 0 0 0 8.533-8.499l.529-136.533c.017-4.711-3.78-8.551-8.499-8.568z"/><path d="M128 119.467h8.533a8.536 8.536 0 0 0 8.533-8.533 8.536 8.536 0 0 0-8.533-8.533H128a8.53 8.53 0 0 0-8.533 8.533 8.53 8.53 0 0 0 8.533 8.533zM196.096 274.748l7.142-35.635c43.085.973 74.095 11.708 83.601 29.167 2.244 4.139 7.407 5.666 11.571 3.413a8.53 8.53 0 0 0 3.413-11.571c-13.389-24.61-50.68-38.144-105.011-38.144-4.241-.077-8.073 2.688-8.917 6.852l-8.533 42.556c-.922 4.625 2.065 9.122 6.69 10.044a8.2 8.2 0 0 0 1.69.171 8.534 8.534 0 0 0 8.354-6.853zM491.076 264.542c-16.725-16.691-41.856-25.506-72.687-25.506-4.932.094-8.764 3.729-8.789 8.508-.009 1.741-.606 42.59-34.133 42.59-33.536 0-34.125-40.841-34.133-42.581-.009-4.702-3.831-8.508-8.533-8.508a8.525 8.525 0 0 0-8.533 8.533c0 19.081 9.216 53.837 42.667 58.931v43.358a8.53 8.53 0 0 0 8.533 8.533 8.536 8.536 0 0 0 8.533-8.533V306.5c28.8-4.395 39.646-30.746 42.086-50.185 22.639 1.271 40.823 8.218 52.924 20.309 10.274 10.249 15.923 24.132 15.923 39.108v136.533a8.53 8.53 0 0 0 8.533 8.533 8.536 8.536 0 0 0 8.533-8.533V315.733c0-19.541-7.432-37.717-20.924-51.191zM153.6 221.867c-9.412 0-17.067 7.654-17.067 17.067 0 6.289 3.456 11.733 8.533 14.694v62.106a8.53 8.53 0 0 0 8.533 8.533 8.536 8.536 0 0 0 8.533-8.533v-62.106c5.069-2.961 8.533-8.405 8.533-14.694.002-9.413-7.661-17.067-17.065-17.067zM59.733 324.267A8.53 8.53 0 0 0 51.2 332.8v136.533a8.53 8.53 0 0 0 8.533 8.533 8.536 8.536 0 0 0 8.533-8.533V332.8c.001-4.71-3.822-8.533-8.533-8.533z"/><path d="M119.279 228.77c-.853-4.147-4.873-6.784-8.926-6.793-44.826 0-79.113 9.6-96.597 27.042C4.634 258.133 0 269.099 0 281.6v170.667a8.53 8.53 0 0 0 8.533 8.533 8.536 8.536 0 0 0 8.533-8.533V281.6c0-7.919 2.867-14.626 8.747-20.506 13.295-13.269 41.574-21.163 78.191-21.982l41.242 197.828c.956 4.608 5.495 7.569 10.095 6.613 4.617-.964 7.578-5.487 6.605-10.095L119.279 228.77z"/></svg>
+                    <h3 class="service__title"> Family-Friendly Atmosphere</h3>
+                    <p class="service__desc">Create lasting memories with your loved ones in our family-friendly
+                        environment. Our restaurant welcomes guests of all ages with a special menu for kids,
+                        comfortable seating, and a warm ambiance, making it the perfect place for family gatherings and
+                        celebrations.</p>
+                </div>
+
+                <div class="service__item">
+                <svg class="service__icon" width="60" height="60" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 462.999 462.999" style="enable-background:new 0 0 462.999 462.999" xml:space="preserve"><path d="M383.5 313c-7.995 0-14.5 6.505-14.5 14.5s6.505 14.5 14.5 14.5 14.5-6.505 14.5-14.5-6.505-14.5-14.5-14.5zM95.5 313c-7.995 0-14.5 6.505-14.5 14.5S87.505 342 95.5 342s14.5-6.505 14.5-14.5-6.505-14.5-14.5-14.5z"/><path d="m444.293 218.312-55.167-24.519-40.382-87.494C343.614 95.182 332.387 88 320.144 88H23.5C10.542 88 0 98.542 0 111.5v200C0 324.458 10.542 335 23.5 335h25.098c3.607 22.64 23.263 40 46.902 40s43.295-17.36 46.902-40h194.195c3.607 22.64 23.263 40 46.902 40s43.295-17.36 46.902-40h9.098c12.958 0 23.5-10.542 23.5-23.5v-64.403a31.524 31.524 0 0 0-18.706-28.785zM349.163 143l22.615 49H303v-49h46.163zM95.5 360C77.58 360 63 345.42 63 327.5c0-17.921 14.58-32.5 32.5-32.5s32.5 14.579 32.5 32.5c0 17.92-14.58 32.5-32.5 32.5zm288 0c-17.92 0-32.5-14.579-32.5-32.5s14.58-32.5 32.5-32.5 32.5 14.579 32.5 32.5c0 17.92-14.58 32.5-32.5 32.5zm64.5-72h-8.5c-4.142 0-7.5 3.357-7.5 7.5s3.358 7.5 7.5 7.5h8.5v8.5c0 4.687-3.813 8.5-8.5 8.5h-9.098c-3.607-22.64-23.263-40-46.902-40s-43.295 17.36-46.902 40H142.402c-3.607-22.64-23.263-40-46.902-40s-43.295 17.36-46.902 40H23.5c-4.687 0-8.5-3.813-8.5-8.5V303h24.5c4.142 0 7.5-3.357 7.5-7.5s-3.358-7.5-7.5-7.5H15V111.5c0-4.687 3.813-8.5 8.5-8.5h296.644a16.55 16.55 0 0 1 14.981 9.585L342.24 128H271.5c-8.547 0-15.5 6.953-15.5 15.5v32c0 17.369 14.131 31.5 31.5 31.5h94.409l46.575 20.7-1.18.716c-6.972 4.233-11.304 11.93-11.304 20.087V263.5a7.5 7.5 0 0 0 7.5 7.5H448v17zM288 143v49h-.5c-9.098 0-16.5-7.402-16.5-16.5v-32a.5.5 0 0 1 .5-.5H288zm160 113h-17v-7.496a8.552 8.552 0 0 1 4.088-7.266l8.616-5.231A16.5 16.5 0 0 1 448 247.096V256z"/><path d="M327.5 288h-176c-4.142 0-7.5 3.357-7.5 7.5s3.358 7.5 7.5 7.5h176c4.142 0 7.5-3.357 7.5-7.5s-3.358-7.5-7.5-7.5zM119.5 120a7.5 7.5 0 0 0-7.5 7.5V160h-9v-32.5a7.5 7.5 0 0 0-7.5-7.5 7.5 7.5 0 0 0-7.5 7.5V160h-9v-32.5a7.5 7.5 0 0 0-7.5-7.5 7.5 7.5 0 0 0-7.5 7.5v48c0 12.958 10.542 23.5 23.5 23.5h.5v64.5a7.5 7.5 0 0 0 7.5 7.5 7.5 7.5 0 0 0 7.5-7.5V199h.5c12.958 0 23.5-10.542 23.5-23.5v-48a7.5 7.5 0 0 0-7.5-7.5zm-7.5 55.5c0 4.687-3.813 8.5-8.5 8.5h-16c-4.687 0-8.5-3.813-8.5-8.5v-.5h33v.5zM151.5 271a7.5 7.5 0 0 0 7.5-7.5V231h15.056c4.565 0 8.876-1.998 11.827-5.481a15.472 15.472 0 0 0 3.462-12.567l-13.244-79.465C174.799 125.672 168.103 120 160.14 120c-8.9 0-16.14 7.24-16.14 16.14V263.5a7.5 7.5 0 0 0 7.5 7.5zm7.5-134.86c0-.628.511-1.14 1.181-1.14.56 0 1.033.4 1.125.953l13.244 79.465c.01.063.038.229-.111.405-.151.177-.319.177-.383.177H159v-79.86z"/></svg>
+
+                    <h3 class="service__title">Gourmet Takeout and Delivery</h3>
+                    <p class="service__desc">Enjoy the gourmet experience from the comfort of your home. Our
+                        takeout and
+                        delivery services bring the flavors of [Restaurant Name] directly to your doorstep. Indulge in
+                        restaurant-quality meals at your convenience, whether it's a cozy night in or a special
+                        celebration.</p>
+                </div>
+
+                <div class="service__item">
+
+                    <svg class="service__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 122.88 120.1" style="enable-background:new 0 0 122.88 120.1" xml:space="preserve" width="60" height="60"><path class="st0" style="fill:currentColor" d="M69.43 4.04c0-2.22 2.19-4.04 4.92-4.04s4.92 1.8 4.92 4.04V21.7c0 2.22-2.19 4.04-4.92 4.04s-4.92-1.8-4.92-4.04V4.04zM13.41 57.17c-.28 0-.53-1.23-.53-2.73s.22-2.72.53-2.72h13.44c.28 0 .53 1.23.53 2.72 0 1.5-.22 2.73-.53 2.73H13.41zm21.41 0c-.28 0-.53-1.23-.53-2.73s.22-2.72.53-2.72h13.44c.28 0 .53 1.23.53 2.72 0 1.5-.22 2.73-.53 2.73H34.82zm21.42 0c-.28 0-.53-1.23-.53-2.73s.22-2.72.53-2.72h13.44c.28 0 .53 1.22.53 2.71-1.35.84-2.64 1.75-3.88 2.74H56.24zM13.44 72.8c-.28 0-.53-1.23-.53-2.73s.22-2.73.53-2.73h13.44c.28 0 .53 1.23.53 2.73 0 1.51-.22 2.73-.53 2.73H13.44zm21.41 0c-.28 0-.53-1.23-.53-2.73s.22-2.73.53-2.73h13.44c.28 0 .53 1.23.53 2.73 0 1.51-.22 2.73-.53 2.73H34.85zM13.46 88.43c-.28 0-.53-1.23-.53-2.73 0-1.51.22-2.73.53-2.73H26.9c.28 0 .53 1.23.53 2.73s-.22 2.73-.53 2.73H13.46zm21.42 0c-.28 0-.53-1.23-.53-2.73 0-1.51.22-2.73.53-2.73h13.44c.28 0 .53 1.23.53 2.73s-.22 2.73-.53 2.73H34.88zM25.21 4.04C25.21 1.81 27.4 0 30.13 0s4.92 1.8 4.92 4.04V21.7c0 2.22-2.2 4.04-4.92 4.04-2.73 0-4.92-1.8-4.92-4.04V4.04zM5.42 38.61h93.77V18.28c0-.7-.28-1.31-.73-1.75-.45-.45-1.09-.73-1.75-.73h-8.99c-1.51 0-2.73-1.23-2.73-2.73s1.22-2.73 2.73-2.73h8.99c2.2 0 4.18.89 5.62 2.33a7.888 7.888 0 0 1 2.33 5.62v32.28c-1.79-.62-3.64-1.12-5.53-1.49v-5.04h.06H5.42V96.7c0 .7.28 1.31.73 1.75.45.45 1.09.73 1.75.73h44.56c.51 1.89 1.15 3.74 1.91 5.51H7.95a7.93 7.93 0 0 1-5.62-2.33A7.888 7.888 0 0 1 0 96.75V18.3c0-2.19.89-4.18 2.33-5.62a7.888 7.888 0 0 1 5.62-2.33h9.6c1.5 0 2.73 1.23 2.73 2.73s-1.23 2.73-2.73 2.73h-9.6c-.7 0-1.31.28-1.75.73-.45.45-.73 1.09-.73 1.75v20.33l-.05-.01zM42.93 15.8a2.74 2.74 0 0 1-2.73-2.73c0-1.5 1.23-2.73 2.73-2.73h18.3c1.51 0 2.73 1.23 2.73 2.73 0 1.51-1.23 2.73-2.73 2.73h-18.3z"/><path class="st1" style="fill-rule:evenodd;clip-rule:evenodd;fill:currentColor" d="M91.09 56.53c8.78 0 16.73 3.56 22.48 9.31 5.74 5.76 9.3 13.71 9.3 22.48s-3.56 16.73-9.3 22.48c-5.76 5.75-13.71 9.31-22.48 9.31s-16.73-3.56-22.48-9.31c-5.75-5.76-9.31-13.71-9.31-22.48s3.56-16.73 9.31-22.48 13.7-9.31 22.48-9.31zm-14 35.17c-.15-.16-.28-.33-.39-.51-.12-.18-.21-.37-.3-.57a3.59 3.59 0 0 1-.23-2.04c.12-.67.42-1.31.9-1.83l.18-.18a3.653 3.653 0 0 1 4.4-.49c.2.12.39.26.57.43l.02.02c1 .96 2.69 2.53 3.8 3.51l.95.85 11.66-12.23c.16-.17.34-.32.54-.45.2-.14.4-.25.61-.34.21-.09.44-.17.67-.22.23-.05.47-.08.7-.08h.01c.23 0 .46.01.69.05a3.755 3.755 0 0 1 1.32.5c.19.12.37.26.55.43l.08.08a3.752 3.752 0 0 1 .78 1.14c.1.21.17.44.22.67.05.23.08.46.09.7v.12c0 .21-.02.42-.06.62a3.683 3.683 0 0 1-.49 1.29c-.12.2-.27.38-.43.55l-14.1 14.77c-.17.18-.34.33-.53.46a3.7 3.7 0 0 1-1.28.58c-.23.06-.46.09-.7.1h-.06c-.22 0-.44-.01-.64-.04l-.05-.01c-.21-.04-.42-.09-.62-.16-.22-.08-.43-.18-.63-.3l-.03-.02c-.19-.12-.37-.25-.54-.39l-.03-.03c-.82-.76-1.71-1.53-2.6-2.31-1.57-1.35-3.73-3.3-5.03-4.67z"/></svg>
+                    <h3 class="service__title">Easy Online Reservations</h3>
+                    <p class="service__desc"> Streamline your dining experience with our convenient online
+                        reservation
+                        system. Plan your visit effortlessly, ensuring a seamless and timely service. Enjoy the
+                        flexibility of choosing your preferred date, time, and seating arrangements with just a few
+                        clicks.</p>
+                </div>
+            </div>
+
+        </section> 
+
+
+
+        <!-- ============ END SERVICES SECTION============= -->
+
+
+        <!-- ============ START MENU SECTION============= -->
+
+        <section id="menu" class="menu section ">
+            <span class="section-subtitle"> Culinary Masterpieces for Every Palate</span>
+            <h2 class="section-title">Explore Our Exquisite Menu</h2>
+
+
+            <div class="bg-image-layer menu__container__bg">
+                <div class="container ds-grid menu__container">
+                    <div class="menu__item">
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Grilled Salmon Delight</h3>
+                            <img src="/assets/images/menu/plate1.png" alt="menu-image"
+                                class="image menu-image">
+                            <span class="menu-item__detail"> Succulent salmon, perfectly grilled, with citrus-infused
+                                quinoa.</span><span class="menu-item__price">$18.99</span>
+                            <a href="#" class="button">Buy Now</a>
+                        </div>
+
+
+                    </div>
+                    <div class="menu__item">
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Mushroom Truffle Risotto</h3>
+                            <img src="/assets/images/menu/plate2.png" alt="menu-image"
+                                class="image menu-image">
+                            <span class="menu-item__detail"> Creamy risotto, wild mushrooms, truffle oil—pure
+                                indulgence.</span><span class="menu-item__price">$16.99</span>
+                            <a href="#" class="button">Buy Now</a>
+                        </div>
+
+
+                    </div>
+
+                    <div class="menu__item">
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Sizzling Garlic Shrimp</h3>
+                            <img src="/assets/images/menu/plate3.png"
+                                alt="menu-image" class="image menu-image">
+                            <span class="menu-item__detail">Jumbo shrimp, sizzled to perfection in garlic
+                                butter.</span><span class="menu-item__price">$20.99</span>
+                            <a href="#" class="button">Buy Now</a>
+                        </div>
+
+
+                    </div>
+
+                    <div class="menu__item">
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Vegetarian Harvest Bowl</h3>
+                            <img src="/assets/images/menu/plate4.png" alt="menu-image" class="image menu-image">
+                            <span class="menu-item__detail">Fresh, vibrant veggies over a bed of quinoa, drizzled with
+                                balsamic.</span><span class="menu-item__price">$14.99</span>
+                            <a href="#" class="button">Buy Now</a>
+                        </div>
+
+
+                    </div>
+
+                    <div class="menu__item">
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Filet Mignon Elegance</h3>
+                            <img src="/assets/images/homeImage.png" alt="menu-image" class="image menu-image">
+                            <span class="menu-item__detail">Tender filet mignon, seared, served with rich red wine
+                                reduction.</span><span class="menu-item__price">$32.99</span>
+                            <a href="#" class="button">Buy Now</a>
+                        </div>
+
+
+                    </div>
+
+                    <div class="menu__item">
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Caprese Pesto Panini</h3>
+                            <img src="/assets/images/homeImage.png" alt="menu-image" class="image menu-image">
+                            <span class="menu-item__detail">Mozzarella, tomatoes, basil pesto—grilled to panini
+                                perfection.</span><span class="menu-item__price">$12.99</span>
+                            <a href="#" class="button">Buy Now</a>
+                        </div>
+
+
+                    </div>
+
+
+                    <div class="menu__item">
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Asian Fusion Noodle Bowl</h3>
+                            <img src="/assets/images/homeImage.png" alt="menu-image" class="image menu-image">
+                            <span class="menu-item__detail">Stir-fried noodles, vibrant veggies, and your choice of
+                                protein.</span><span class="menu-item__price">$15.99</span>
+                            <a href="#" class="button">Buy Now</a>
+                        </div>
+
+
+                    </div>
+
+                    <div class="menu__item">
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Decadent Chocolate Fondue</h3>
+                            <img src="/assets/images/homeImage.png" alt="menu-image" class="image menu-image">
+                            <span class="menu-item__detail">Dive into indulgence with our rich chocolate fondue, perfect
+                                for sharing.</span><span class="menu-item__price">$8.99</span>
+                            <a href="#" class="button">Buy Now</a>
+                        </div>
+
+
+                    </div>
+
+                    <div class="menu__item">
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Berbecue Salad</h3>
+                            <img src="/assets/images/homeImage.png" alt="menu-image" class="image menu-image">
+                            <span class="menu-item__detail">Delicious Dish</span><span
+                                class="menu-item__price">$23.99</span>
+                            <a href="#" class="button">Buy Now</a>
+                        </div>
+
+
+                    </div>
+                </div>
+
+
+
+            </div>
+        </section> 
+
+        <!-- ============ END MENU SECTION============= -->
+
+
+        <!-- ============ START APP SECTION============= -->
+         <section class="app section container">
+            <div class="app__container ds-grid">
+                <div class="app__content">
+                    <span class="section-subtitle">App</span>
+                    <h2 class="section-title">App is a viable</h2>
+                    <p class="app__desc">Explore the world of flavors at your fingertips! Download the [Restaurant Name] app, available on both iOS and Android. Delight in exclusive offers, easy table reservations, delectable menu previews, and personalized dining experiences—all conveniently accessible from your mobile device. Join our culinary community and elevate your dining adventures with just a tap.</p>
+
+
+                  <div class="app__stores">
+                        <a href="#"><img class="app__store" src="assets/images/app/app1.png" alt=""></a>
+                        <a href="#"><img class="app__store" src="assets/images/app/app2.png" alt=""></a>
+                    </div> 
+                </div>
+
+
+
+
+                 <img class="app__image" src="/assets/images/app/movil-app.png" alt=""> 
+            </div>
+
+        </section>
+
+        <!-- ============ END APP SECTION============= -->
+
+        <!-- ============ START CONTACT SECTION============= -->
+
+         <section id="contact" class="contact section container">
+            <div class="contact__container ds-grid">
+                <div class="take-action ds-grid">
+
+                    <div class="contact__content">
+                        <span class="section-subtitle">Let's Talk</span>
+                        <h2 class="section-title">Contact Us</h2>
+                        <p class="contact__desc">Find our application and download Lorem ipsum dolor sit amet consectetur
+                            adipisicing elit. Aperiam exercitationem accusantium amet quidem nostrum eligendi culpa
+                            doloribus quia laboriosam commodi nihil error ratione impedit eius, reiciendis enim. Blanditiis
+                            vel tempore veniam. Eius, perspiciatis. Consequatur alias suscipit quasi magnam deleniti ad!</p>
+                    </div>
+    
+                    <div class="contact__button">
+                        <a href="#" class="button">Contact us now</a>
+                    </div>
+                </div>
+
+            </div>
+
+
+        </section> 
+        <!-- ============ END CONTACT SECTION============= -->
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+     <footer class="footer section container">
+        <div class="footer__container ds-flexbox">
+            <div class="footer__column">
+                <a href="" class="footer__logo">Falafal Restaurant</a>
+                <span class="footer__desc">Restaurant Lorem ipsum dolor, sit amet consectetur adipisicing elit. Nihil,
+                    qui.</span>
+                <div>
+
+                    <a href="" class="footer__social"><i class="social__icon"></i></a>
+                    <a href="" class="footer__social"><i class="social__icon"></i></a>
+                    <a href="" class="footer__social"><i class="social__icon"></i></a>
+                </div>
+            </div>
+
+            <div class="footer__column">
+                <h3 class="footer___title">Services</h3>
+
+                <ul>
+                    <li><a href="" class="footer__link">Delivery</a></li>
+                    <li><a href="" class="footer__link">Pricing</a></li>
+                    <li><a href="" class="footer__link">Fast Food</a></li>
+                    <li><a href="" class="footer__link">Reserve your spot</a></li>
+                </ul>
+            </div>
+
+
+            <div class="footer__column">
+                <h3 class="footer___title">Information</h3>
+
+                <ul>
+                    <li><a href="" class="footer__link">Event</a></li>
+                    <li><a href="" class="footer__link">Contact Us</a></li>
+                    <li><a href="" class="footer__link">Privacy Policy</a></li>
+                    <li><a href="" class="footer__link">Terms of services</a></li>
+                </ul>
+
+            </div>
+
+            <div class="footer__column">
+                <h3 class="footer___title">Address</h3>
+                <Address>
+                    Lima - Preu
+                    <br>
+                    3r Union #9999
+                    <br>
+                    <a style="color: inherit;" href="tel:11234567890">999 - 888 - 777</a>
+                    <br>
+                    <a style="color: inherit;" href="mailto:example@example.com">falafelfood@email.com</a>
+
+                </Address>
+
+            </div>
+
+        </div>
+        <p class="footer__copyright">&#169; <span class="copyright-date">2023</span> EgFalafl. All right reserved.
+        </p>
+    </footer> 
+
+
+
+    <!-- SCROLL REVEAL -->
+
+    <!--    LIB JS -->
+
+    <!-- <script src="https://unpkg.com/scrollreveal"></script> -->
+    <script src="/assets/js/jquery.js"></script>
+    <script src="/assets/js/jquery.migrate.js"></script>
+
+
+    <script src="/assets/scripts/jquery.easeScroll.js"></script> 
+
+    <!-- MAIN JS     -->
+   
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>

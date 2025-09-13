@@ -1,0 +1,16 @@
+User-agent: *
+Disallow: /admin/                   # Disallow access to admin pages
+Disallow: /private/                 # Disallow access to private files
+Disallow: /temp/                    # Disallow access to temporary files
+Disallow: /cgi-bin/                 # Disallow access to CGI scripts
+Disallow: /images/                  # Disallow access to images directory
+
+User-agent: Googlebot              # Specific rules for Googlebot
+Disallow: /special-content/        # Don't index special content
+
+User-agent: Bingbot                # Specific rules for Bingbot
+Disallow: /restricted-area/       # Don't index restricted area
+
+User-agent: *
+Crawl-delay: 5                     # Set a crawl delay for all other bots
+Allow: /  
